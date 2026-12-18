@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE,MedAPE,MAPE_excl_outliers
+ridge (no market features),143.7807,640.9146,0.0612,0.0362,0.0384
+ridge + market,123.3081,634.668,0.0543,0.0279,0.0312
+ridge + market + GBM (final),120.1983,633.6047,0.0526,0.0258,0.0295
